@@ -1,2 +1,2 @@
-# ashray
-Mental health app with Leo chatbot
+# Ashray
+Mental wellness companion web app with an AI chatbot
